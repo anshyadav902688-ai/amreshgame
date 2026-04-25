@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🧠 Memory Master - 3 Brain Games</title>
+    
+    <!-- 🔥 CSS LINK - TOP -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🧠 Memory Master</h1>
+        <p>3 Fun Memory Games - Track Your Progress!</p>
+
+        <!-- Main Menu -->
+        <div id="mainMenu">
+            <div class="game-menu">
+                <div class="game-card" onclick="startGame('cards')">
+                    <div class="game-icon">🃏</div>
+                    <h3>Card Match</h3>
+                    <p>Find matching pairs</p>
+                </div>
+                <div class="game-card" onclick="startGame('sequence')">
+                    <div class="game-icon">🔢</div>
+                    <h3>Number Sequence</h3>
+                    <p>Repeat the pattern</p>
+                </div>
+                <div class="game-card" onclick="startGame('colors')">
+                    <div class="game-icon">🌈</div>
+                    <h3>Color Memory</h3>
+                    <p>Remember colors</p>
+                </div>
+            </div>
+            <button class="btn" onclick="showRecords()">🏆 View Records</button>
+            <button class="btn" onclick="resetRecords()">🔄 Reset Records</button>
+        </div>
+
+        <!-- Game Screens -->
+        <div id="gameScreen" class="game-screen">
+            <div class="stats">
+                <div>Score: <span id="score">0</span></div>
+                <div>Best: <span id="bestScore">0</span></div>
+                <div>Level: <span id="level">1</span></div>
+            </div>
+            
+            <div id="gameArea"></div>
+            <div id="gameControls"></div>
+            
+            <button class="btn" onclick="backToMenu()" style="margin-top: 20px;">🏠 Main Menu</button>
+        </div>
+
+        <!-- Records Screen -->
+        <div id="recordsScreen" class="game-screen" style="display: none;">
+            <h2>🏆 Your Records</h2>
+            <div id="recordsList" class="records"></div>
+            <button class="btn" onclick="showMainMenu()">🏠 Back to Menu</button>
+        </div>
+    </div>
+
+    <!-- 🔥 JAVASCRIPT LINK - BOTTOM -->
+    <script src="script.js"></script>
+</body>
+</html>
